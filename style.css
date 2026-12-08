@@ -44,9 +44,10 @@ body {
 	position: relative;
 }
 #header {
- background: #222222 url(header.jpg) center top no-repeat;
-  background-size: 100% auto;
-  height: 700px;
+    background: #222222 url(header.jpg) center top no-repeat;
+    background-size: cover;
+    background-position: center top;
+    height: 700px;
 }
 #logo {
   display: none;
