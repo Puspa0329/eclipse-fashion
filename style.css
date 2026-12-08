@@ -229,27 +229,31 @@ h2 {
 }
 
 
+
 #seas-one {
   float: left;
   width: 295px;
   margin-right: 3px;
-  background: url("images/men1.jpg") center center no-repeat;
+  background: url("men1.jpg") center center no-repeat;
   background-size: cover;
+  height: 300px;
 }
 
 #seas-two {
   float: left;
   width: 295px;
   margin-right: 3px;
-  background: url("images/women2.jpg") center center no-repeat;
+  background: url("women2.jpg") center center no-repeat;
   background-size: cover;
+  height: 300px;
 }
 
 #seas-three {
   float: left;
   width: 304px;
-  background: url("images/kids1.jpg") center center no-repeat;
+  background: url("kids1.jpg") center center no-repeat;
   background-size: cover;
+  height: 300px;
 }
 
 #seas p {
