@@ -44,7 +44,7 @@ body {
 	position: relative;
 }
 #header {
-  background: #222222 url(images/header.jpg) center top no-repeat;
+ background: #222222 url(header.jpg) center top no-repeat;
   background-size: 100% auto;
   height: 700px;
 }
