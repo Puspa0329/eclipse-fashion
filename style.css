@@ -45,8 +45,9 @@ body {
 }
 #header {
     background: #222222 url(header.jpg) center top no-repeat;
-    background-size: cover;
+    background-size: contain;
     background-position: center top;
+    background-repeat: no-repeat;
     height: 700px;
 }
 #logo {
